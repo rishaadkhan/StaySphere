@@ -250,7 +250,7 @@ docker run -p 1010:1010 \
 ## 📂 Project Structure
 
 ```text
-src/main/java/com/rishaad/staybooking/airBnbApp
+src/main/java/com/rishaad/staybooking/staysphere
 ├── advice          # GlobalResponseHandler & GlobalExceptionHandler
 ├── config          # MapperConfig, StripeConfig, OpenApiConfig
 ├── controller      # REST Controllers & Swagger root redirect

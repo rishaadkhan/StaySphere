@@ -31,7 +31,7 @@
         </filter>
     </appender>
     <!-- Only your application's logs go to file -->
-    <logger name="com.rishaad.staybooking.airBnbApp" level="DEBUG" additivity="false">
+    <logger name="com.rishaad.staybooking.staysphere" level="DEBUG" additivity="false">
         <appender-ref ref="APPLICATION_FILE"/>
         <appender-ref ref="CONSOLE"/>
     </logger>
