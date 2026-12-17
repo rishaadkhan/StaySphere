@@ -33,6 +33,5 @@ build/
 .vscode/
 
 #### Git Ignore ###
-pom.xml
 logs
 .env
